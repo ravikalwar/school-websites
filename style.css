@@ -1,0 +1,109 @@
+body
+{
+    background-color: blanchedalmond;
+
+}
+#name
+{
+    h4
+    {
+        background-color:whitesmoke;
+        color:goldenrod;
+        font-size:35px;
+        font-family:cursive;
+        margin:100px;
+        padding:30px;
+        position:relative;
+    }
+}
+#navigation
+{
+    margin:20px;
+    padding:10px;
+    a
+    {
+        font-size:20px;
+        font-family:cursive;
+        color:black;
+        text-decoration:none;
+        border:2px solid brown;
+        border-radius:20px;
+        margin:20px;
+    }
+    marquee
+    {
+        font-size:20px;
+        font-family:Verdana, Geneva, Tahoma, sans-serif;
+        color:cadetblue;
+        background-color:aliceblue;
+        border:2px dahsed brown;
+        margin:20px;
+        padding:10px;
+    }
+}
+#about
+{
+    p
+    {
+        background-color:silver;
+        border:1.5px solid gold;
+        border-radius:25px;
+        font-size:20px;
+        font-family:'Times New Roman', Times, serif;
+        color:brown;
+        margin:20px;
+        padding:20px;
+    }
+}
+#addmission
+{
+    color:tomato;
+    font-size:18px;
+    margin:20px;
+    p
+    {
+        background-color:black;
+        border:2px solid tomato;
+        border-radius:20px;
+        font-size:20px;
+        font-family:Georgia, 'Times New Roman', Times, serif;
+        color:gold;
+        margin:25px;
+        padding:20px;
+    }
+    a
+    {
+        text-decoration:none;
+        font-size:18px;
+        font-family:Arial, Helvetica, sans-serif;
+        color:goldenrod;
+
+    }
+}
+#facilities
+{
+    margin:20px;
+    p
+    {
+        background-color:whitesmoke;
+        border:2px dashed red;
+        border-top-left-radius: 40px;
+        border-top-right-radius: 60px;
+        font-size:20px;
+        font-family:'Times New Roman', Times, serif;
+        color:sienna;
+        margin:20px;
+        padding:20px;
+    }
+}
+#footer
+{
+    margin:30px;
+    marquee
+    {
+        background-color: whitesmoke;
+        font-size:20px;
+        font-family:cursive;
+        color:brown;
+    }
+}

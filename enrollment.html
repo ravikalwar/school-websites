@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>school name</title>
+    <link rel="stylesheet" href="enrollment.css">
+</head>
+<body>
+    <div id="nav">
+        <a href="index.html">Home</a>
+    </div>
+    <div id="form">
+        <h5>For students</h5>
+        <form action="action.html" method="post">
+            <label for="first">First name</label>
+            <input id="first" name="first" type="text"><br>
+            <label for="last">Last name</label>
+            <input id="last" name="last" type="text"><br/>
+            <label for="dob">DOB: </label>
+            <input id="dob" name="dob" type="date"><br>
+            <label for="pre class">Previous class</label>
+            <input id="pre class" name="pre class" type="text"><br>
+            <label for="school">Previous school</label>
+            <input id="school" name="school" type="text"><br>
+            <label for="select">GPA/Percentage</label>
+            <select id="select" name="select">
+                <option>Choose your GPA of previous school</option>
+                <option>3.6-4 GPA</option>
+                <option>3.2-3.6 GPA</option>
+                <option>2.8-3.2 GPA</option>
+                <option>2.4-2.8 GPA</option>
+                <option>2-2.4 GPA</option>
+                <option>1.6-2 GPA</option>
+                <option>below 1.6 GPA</option>
+            </select>
+          <br>  <label for="address">Permanent address</label>
+            <input id="address" name="address" type="text"><br>
+            <label for="contact">Contact No: </label>
+            <input id="contact" name="contact" type="number">
+        <br/><label for="guard">Guardian name: </label>
+        <input id="guard" name="guard" type="text">
+        </br><label for="relation">Relation of guardian</label>
+        <select id="relation" name="guardian">
+            <option>Father</option>
+            <option>Mother</option>
+        </select>
+        <h5>For guardian</h5>
+        <label for="father">Father's name:</label>
+        <input id="father" name="father" type="text">
+        <br><label for="mother">Mother's name: </label>
+        <input id="mother" name="mother" type="text"><br>
+        <label for="spouse">Total spouse:</label>
+        <input id="spouse" name="spouse" type="number"><br>
+        <label for="citizen">Citizen</label>
+        <select id="citizen" name="citizen">
+            <option>Nepaleese</option>
+            <option>Indian</option>
+            <option>Other countrie's</option>
+        </select>
+       <br> <label for="citizenship">Citizenship card no:</label>
+        <input id="citizenship" name="citizenship" type="text"><br>
+        <label for="birth">Student Birth certificate No:</label>
+        <input id="birth" name="birth" type="text"><br>
+        <label for="occup">Occupation</label>
+        <select id="occup" name="occup">
+            <option>Health services</option>
+            <option>Educational services</option>
+            <option>Financial sector</option>
+            <option>Repairing sector</option>
+            <option>Agriculture services</option>
+            <option>Bussiness man</option>
+            <option>self services</option>
+            <option>others</option>
+        </select>
+        <br><h5>For Adminstratives</h5>
+        <label for="admis">Admitted class</label>
+        <input id="admis" name="admis" type="number">
+        <br><label for="emis">Iemis no:</label>
+        <input id="emis" name="emis" type="text"><br>
+        <label for="date">Admitted date</label>
+        <input id="date" name="date" type="datetime-local">
+        <div id="help">
+            <input id="services" name="services" type="checkbox">Transportation facilities
+            <input id="services" name="services" type="checkbox">Hostel facilities
+            <input id="services" name="services" type="checkbox">others           
+        </div>
+
+            <label for="submit">
+            <input id="submit" type="submit" value="submit" onclick="alert('Your form was submitted, Thanks for your services')">
+        </label>
+
+        </form>
+    </div>
+</body>
+</html>

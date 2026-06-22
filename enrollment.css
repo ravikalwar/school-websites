@@ -1,0 +1,54 @@
+body
+{
+    background-color:bisque;
+}
+#nav
+{
+    a
+    {
+        font-size:20px;
+        font-family:'Times New Roman', Times, serif;
+        color:goldenrod;
+        text-decoration:none;
+        border:2px solid brown;
+        border-radius:20px;
+    }
+}
+#form
+{
+    margin:30px;
+    padding:10px;
+    align-items:center;
+    align-content:center;
+    h5
+    {
+        color:brown;
+        font-family:curscive;
+        text-decoration:underline;
+        font-size:17px;
+    }
+    label
+    {
+        color:orangered;
+        font-family:cursive;
+        padding:5px;
+    }
+    input
+    {
+        color:goldenrod;
+        font-family:Verdana, Geneva, Tahoma, sans-serif;
+        position:absolute;
+        margin:auto;
+        align-content:center;
+    }
+        #services
+        {
+            font-size:16px;
+            font-family:cursive;
+            color:tomato;
+            margin:10px;
+            padding:5px;
+        }
+
+
+}
